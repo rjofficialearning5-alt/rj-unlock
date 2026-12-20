@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Roich | @Rjofficialearn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Hind+Siliguri:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d1f4e;--mute:#555a82;--b1:#5b3fd6;--b2:#2f1f8f;--acc1:#ff8a3d;--acc2:#e8456b;--ok:#12a36b;--warn:#c4344d}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;color:var(--ink);font:16px/1.5 Archivo,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip;
+background:#f7f3ff;min-height:100vh}
+button,input,select{font:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc1);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:60vmax;height:60vmax;left:-20vmax;top:-25vmax;background:#ffc9a8}
+.b2{width:55vmax;height:55vmax;right:-22vmax;top:-10vmax;background:#c9b6ff;animation-delay:-6s}
+.b3{width:50vmax;height:50vmax;left:10vmax;bottom:-30vmax;background:#a6f0dc;animation-delay:-11s}
+.b4{width:30vmax;height:30vmax;right:5vmax;bottom:10vmax;background:#ffb3cf;animation-delay:-3s}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.floor{position:absolute;left:-50%;right:-50%;bottom:-10px;height:45vh;transform:perspective(420px) rotateX(62deg);transform-origin:bottom;
+background:linear-gradient(rgba(91,63,214,.22) 1.5px,transparent 1.5px) 0 0/60px 60px,linear-gradient(90deg,rgba(91,63,214,.22) 1.5px,transparent 1.5px) 0 0/60px 60px;
+-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%);animation:run 4s linear infinite}
+@keyframes run{to{background-position:0 60px,0 60px}}
+.noise{position:absolute;inset:0;opacity:.35;background:radial-gradient(rgba(29,31,78,.12) .8px,transparent 1px) 0 0/4px 4px}
+.cn{position:absolute;width:var(--s);height:var(--s);border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:calc(var(--s)*.42);color:#a5620c;
+background:radial-gradient(circle at 32% 28%,#fff6cf,#ffd25e 45%,#e9a426 75%,#b87412);box-shadow:inset -3px -4px 0 rgba(140,80,0,.35),0 14px 24px -10px rgba(140,80,0,.5);animation:spin 7s ease-in-out infinite;font-family:Archivo,sans-serif}
+.cn::before{content:"";position:absolute;inset:14%;border-radius:50%;border:2px solid rgba(165,98,12,.45)}
+@keyframes spin{0%,100%{transform:translateY(0) rotateY(0) rotate(-8deg)}50%{transform:translateY(-20px) rotateY(180deg) rotate(8deg)}}
+.spark{position:absolute;width:10px;height:10px;background:#fff;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(.3);opacity:.3}}
+</style>
+<div class="bg" aria-hidden="true">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i>
+  <div class="floor"></div><div class="noise"></div>
+  <i class="cn" style="--s:54px;left:6%;top:9%">RJ</i>
+  <i class="cn" style="--s:34px;left:58%;top:5%;animation-delay:-2s">$</i>
+  <i class="cn" style="--s:42px;right:5%;top:30%;animation-delay:-4s">RJ</i>
+  <i class="cn" style="--s:26px;left:4%;top:44%;animation-delay:-5s">$</i>
+  <i class="spark" style="left:40%;top:14%"></i><i class="spark" style="right:22%;top:20%;animation-delay:-1s"></i><i class="spark" style="left:14%;top:30%;animation-delay:-1.8s"></i>
+</div>
+
+<style>
+.wrap{position:relative;z-index:1;max-width:560px;margin:auto;padding:16px 16px 60px}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:clamp(40px,12vh,110px)}
+.lang{appearance:none;border:1.5px solid rgba(29,31,78,.25);background:rgba(255,255,255,.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231d1f4e' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;padding:8px 34px 8px 14px;border-radius:12px;font-weight:600;color:var(--ink);min-height:42px;cursor:pointer;backdrop-filter:blur(6px)}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 18px 7px 7px;border-radius:99px;background:rgba(255,255,255,.8);box-shadow:0 8px 24px -10px rgba(47,31,143,.35),inset 0 0 0 1px rgba(255,255,255,.9);text-decoration:none;font-weight:800;font-size:15px;min-height:46px}
+.pill i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.pill svg{width:16px;height:16px;fill:#fff}
+h1{font-size:clamp(36px,9vw,48px);line-height:1.05;margin:0 0 22px;font-weight:900;letter-spacing:-.02em;color:var(--b2)}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc1),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+<div class="wrap">
+  <div class="topbar">
+    <select class="lang" id="lang" aria-label="Language">
+      <option value="en">English</option><option value="bn">বাংলা</option><option value="es">Español</option><option value="fr">Français</option><option value="hi">हिन्दी</option>
+    </select>
+  </div>
+  <div class="pills">
+    <a class="pill" href="https://x.com/Rjofficialearn" target="_blank" rel="noopener"><i style="background:#000"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg></i>Mr. Roich</a>
+    <a class="pill" href="https://t.me/RjOfficialEarningBD" target="_blank" rel="noopener"><i style="background:#28a8e9"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1-1 .2-1.5L20.6 2.9c.9-.3 1.6.2 1.3 1.4z"/></svg></i>RJ Official Earning</a>
+  </div>
+  <h1 id="h1">Unlock your <em>link</em>.</h1>
+
+<style>
+.card{position:relative;overflow:hidden;border-radius:26px;padding:22px 22px 18px;background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(246,243,255,.82) 60%,rgba(232,250,244,.85));box-shadow:0 30px 60px -28px rgba(47,31,143,.45),inset 0 0 0 1.5px rgba(255,255,255,.95);backdrop-filter:blur(10px)}
+.head{display:flex;justify-content:space-between;font-weight:800;font-size:15px;color:#3a3d66}
+.prog{position:relative;height:7px;border-radius:9px;background:rgba(91,63,214,.13);margin:12px 0 18px}
+.prog i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:linear-gradient(90deg,var(--b1),var(--b2));transition:width .45s}
+.prog b{position:absolute;top:50%;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border-radius:50%;background:#fff;border:3.5px solid var(--b1);box-shadow:0 0 0 5px rgba(91,63,214,.15);transition:left .45s}
+.num{position:absolute;right:20px;top:58px;font-size:84px;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(91,63,214,.14);pointer-events:none}
+.ico{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,var(--b1),var(--b2));box-shadow:0 10px 20px -8px rgba(47,31,143,.6);margin-bottom:14px;overflow:hidden}
+.ico svg{width:26px;height:26px;fill:#fff}
+.ico.av{background:linear-gradient(145deg,#ffd166,#ff8a3d);border:3px solid #fff;outline:2px solid var(--b1);font-weight:900;color:#2f1f8f;font-size:20px}
+.tag{display:inline-block;font-size:13px;font-weight:800;color:var(--b1);border:1.5px dashed rgba(91,63,214,.45);padding:3px 11px;border-radius:99px;margin-bottom:8px}
+h2{margin:0 0 4px;font-size:24px;font-weight:900;color:var(--b2);line-height:1.2}
+.desc{margin:0 0 16px;color:var(--mute)}
+.row{display:flex;gap:10px}
+.row input{flex:1;font-size:16px;padding:12px 15px;border-radius:14px;border:1.5px solid rgba(29,31,78,.15);background:rgba(255,255,255,.9);color:var(--ink);min-height:50px;box-shadow:inset 0 2px 6px rgba(29,31,78,.06)}
+.row input:focus{outline:none;border-color:var(--b1);box-shadow:0 0 0 4px rgba(91,63,214,.15)}
+.gloss{position:relative;overflow:hidden;border:0;border-radius:99px;padding:12px 24px;min-height:50px;font-weight:800;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(180deg,#7a5cff,var(--b1) 50%,var(--b2));box-shadow:0 10px 22px -8px rgba(47,31,143,.7),inset 0 1px 0 rgba(255,255,255,.45)}
+.gloss::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sh 3.2s ease-in-out infinite}
+@keyframes sh{0%,60%{left:-60%}100%{left:130%}}
+.gloss.hot{background:linear-gradient(180deg,#ffb26b,var(--acc1) 50%,var(--acc2));box-shadow:0 10px 22px -8px rgba(232,69,107,.7),inset 0 1px 0 rgba(255,255,255,.5)}
+.gloss svg{width:17px;height:17px;fill:currentColor}
+.msg{min-height:24px;font-size:14px;margin-top:10px;font-weight:600}
+.msg.bad{color:var(--warn)}.msg.ok{color:var(--ok)}
+.prev{font-size:13px;word-break:break-all;background:rgba(91,63,214,.08);color:var(--b2);padding:9px 13px;border-radius:12px;margin-bottom:14px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.nav{background:linear-gradient(180deg,#4a3bb0,var(--b2));padding:12px 22px}
+.nav:disabled{background:linear-gradient(180deg,#c4bdf0,#a9a0e3);box-shadow:none;cursor:not-allowed}
+.nav:disabled::after{display:none}
+.steps{display:flex;gap:6px}
+.steps span{width:22px;height:8px;border-radius:9px;background:rgba(91,63,214,.18);transition:.3s}
+.steps span.on{width:30px;background:var(--b1)}
+.steps span.dn{background:var(--ok)}
+.count{text-align:center;color:#3a3d66;font-size:15px;margin:14px 0 0}
+</style>
+  <section class="card" aria-live="polite">
+    <div class="head"><span id="how">How it works</span><span id="cnt">1 / 4</span></div>
+    <div class="prog"><i id="pi"></i><b id="pb"></b></div>
+    <div class="num" id="num">01</div>
+    <div id="body"></div>
+    <div class="foot">
+      <button class="gloss nav" id="back">← <span id="tb">Back</span></button>
+      <div class="steps" id="steps"></div>
+      <button class="gloss nav" id="next"><span id="tn">Next</span> →</button>
+    </div>
+    <p class="count" id="count">0 of 3 steps done</p>
+  </section>
+</div>
+
+<script>
+{
+const X='https://x.com/Rjofficialearn',TG='https://t.me/RjOfficialEarningBD',WAIT=8000,FAST=4000;
+const T={
+en:{h1:'Unlock your <em>link</em>.',how:'How it works',back:'Back',next:'Next',step:(a,b)=>`Step ${a} of ${b}`,done:(a,b)=>`${a} of ${b} steps done`,
+ s:[['Paste a post link','Copy the link of a post on X and paste it here.'],['Follow @Rjofficialearn','Tap the button, follow Mr. Roich on X, then come back.'],['Join Telegram','Join RJ Official Earning on Telegram, then come back.'],['Your link is ready','All steps done. Tap below to open your link.']],
+ paste:'Paste',ph:'https://x.com/username/status/…',bad:'Paste a valid X post link first.',fx:'Follow on X',jt:'Join Telegram',open:'Open link',again:'Start over',
+ first:'Tap the button above first.',away:'Do the step on the other page, then come back here.',fast:'You came back too fast. Do the step first, then return.',more:'Give it a few more seconds, then tap Next.',good:'Nice! Tap Next.'},
+bn:{h1:'আপনার <em>লিংক</em> আনলক করুন।',how:'কীভাবে কাজ করে',back:'পিছনে',next:'পরবর্তী',step:(a,b)=>`ধাপ ${a} / ${b}`,done:(a,b)=>`${b}টার মধ্যে ${a}টা ধাপ শেষ`,
+ s:[['পোস্টের লিংক দিন','X-এর একটা পোস্টের লিংক কপি করে এখানে পেস্ট করুন।'],['@Rjofficialearn ফলো করুন','বাটনে চাপ দিন, X-এ Mr. Roich-কে ফলো করে ফিরে আসুন।'],['Telegram-এ জয়েন করুন','RJ Official Earning-এ জয়েন করে ফিরে আসুন।'],['আপনার লিংক তৈরি','সব ধাপ শেষ। নিচে চাপ দিয়ে লিংক খুলুন।']],
+ paste:'পেস্ট',ph:'https://x.com/username/status/…',bad:'আগে সঠিক X পোস্টের লিংক দিন।',fx:'X-এ ফলো করুন',jt:'Telegram-এ জয়েন',open:'লিংক খুলুন',again:'আবার শুরু',
+ first:'আগে উপরের বাটনে চাপ দিন।',away:'অন্য পেজে কাজটা করে এখানে ফিরে আসুন।',fast:'খুব তাড়াতাড়ি ফিরে এসেছেন। আগে কাজটা করুন।',more:'আরও কয়েক সেকেন্ড পর Next চাপুন।',good:'দারুণ! এবার Next চাপুন।'},
+es:{h1:'Desbloquea tu <em>enlace</em>.',how:'Cómo funciona',back:'Atrás',next:'Siguiente',step:(a,b)=>`Paso ${a} de ${b}`,done:(a,b)=>`${a} de ${b} pasos hechos`,
+ s:[['Pega un enlace','Copia el enlace de una publicación de X y pégalo aquí.'],['Sigue a @Rjofficialearn','Toca el botón, sigue a Mr. Roich en X y vuelve.'],['Únete a Telegram','Únete a RJ Official Earning en Telegram y vuelve.'],['Tu enlace está listo','Todo listo. Toca abajo para abrir tu enlace.']],
+ paste:'Pegar',ph:'https://x.com/usuario/status/…',bad:'Primero pega un enlace válido de X.',fx:'Seguir en X',jt:'Unirse a Telegram',open:'Abrir enlace',again:'Empezar de nuevo',
+ first:'Primero toca el botón de arriba.',away:'Haz el paso en la otra página y vuelve aquí.',fast:'Volviste muy rápido. Haz el paso primero.',more:'Espera unos segundos y toca Siguiente.',good:'¡Bien! Toca Siguiente.'},
+fr:{h1:'Débloque ton <em>lien</em>.',how:'Comment ça marche',back:'Retour',next:'Suivant',step:(a,b)=>`Étape ${a} sur ${b}`,done:(a,b)=>`${a} étape(s) sur ${b} faites`,
+ s:[['Colle un lien','Copie le lien d’un post X et colle-le ici.'],['Suis @Rjofficialearn','Appuie sur le bouton, suis Mr. Roich sur X, puis reviens.'],['Rejoins Telegram','Rejoins RJ Official Earning sur Telegram, puis reviens.'],['Ton lien est prêt','Tout est fait. Appuie ci-dessous pour ouvrir ton lien.']],
+ paste:'Coller',ph:'https://x.com/utilisateur/status/…',bad:'Colle d’abord un lien X valide.',fx:'Suivre sur X',jt:'Rejoindre Telegram',open:'Ouvrir le lien',again:'Recommencer',
+ first:'Appuie d’abord sur le bouton.',away:'Fais l’étape sur l’autre page, puis reviens.',fast:'Tu es revenu trop vite. Fais l’étape d’abord.',more:'Attends quelques secondes puis appuie sur Suivant.',good:'Super ! Appuie sur Suivant.'},
+hi:{h1:'अपना <em>लिंक</em> अनलॉक करें।',how:'कैसे काम करता है',back:'पीछे',next:'आगे',step:(a,b)=>`चरण ${a} / ${b}`,done:(a,b)=>`${b} में से ${a} चरण पूरे`,
+ s:[['पोस्ट लिंक डालें','X पोस्ट का लिंक कॉपी करके यहाँ पेस्ट करें।'],['@Rjofficialearn को फ़ॉलो करें','बटन दबाएँ, X पर Mr. Roich को फ़ॉलो करें, फिर लौटें।'],['Telegram जॉइन करें','RJ Official Earning जॉइन करें, फिर लौटें।'],['आपका लिंक तैयार है','सब पूरा। लिंक खोलने के लिए नीचे दबाएँ।']],
+ paste:'पेस्ट',ph:'https://x.com/username/status/…',bad:'पहले सही X पोस्ट लिंक डालें।',fx:'X पर फ़ॉलो करें',jt:'Telegram जॉइन करें',open:'लिंक खोलें',again:'फिर से शुरू',
+ first:'पहले ऊपर का बटन दबाएँ।',away:'दूसरे पेज पर काम करके यहाँ लौटें।',fast:'आप बहुत जल्दी लौट आए। पहले काम पूरा करें।',more:'कुछ सेकंड रुककर आगे दबाएँ।',good:'बढ़िया! आगे दबाएँ।'}};
+const SV={link:'<svg viewBox="0 0 24 24"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 1 1 4.2 4.2l-2 2a1 1 0 0 1-1.4-1.4l2-2a1 1 0 1 0-1.4-1.4L12 13.4a1 1 0 0 1-1.4 0zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 1 1-4.2-4.2l2-2a1 1 0 0 1 1.4 1.4l-2 2a1 1 0 1 0 1.4 1.4L12 10.6a1 1 0 0 1 1.4 0z"/></svg>',
+x:'<svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>',
+tg:'<svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1-1 .2-1.5L20.6 2.9c.9-.3 1.6.2 1.3 1.4z"/></svg>',
+open:'<svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>'};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const valid=u=>/^https?:\/\/(www\.|mobile\.)?(x|twitter)\.com\/[A-Za-z0-9_]{1,15}\/status\/\d+/i.test(u.trim());
+let st={lang:'en',step:0,url:'',done:[false,false,false],clk:[0,0,0]};
+try{const s=JSON.parse(localStorage.getItem('rjg3')||'null');if(s)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('rjg3',JSON.stringify(st))}catch(e){}};
+const msg=(t,c)=>{const m=$('msg');if(m){m.textContent=t;m.className='msg '+(c||'')}};
+
+function render(){
+  const t=T[st.lang],k=st.step;document.documentElement.lang=st.lang;$('lang').value=st.lang;
+  $('h1').innerHTML=t.h1;$('how').textContent=t.how;$('tn').textContent=t.next;
+  $('cnt').textContent=`${k+1} / 4`;$('num').textContent='0'+(k+1);
+  const pct=k/3*100;$('pi').style.width=pct+'%';$('pb').style.left=pct+'%';
+  $('steps').innerHTML=[0,1,2,3].map(i=>`<span class="${i===k?'on':''} ${i<k?'dn':''}"></span>`).join('');
+  const nd=st.done.filter(Boolean).length;$('count').textContent=t.done(nd,3);
+  const [h,p]=t.s[k];
+  const icon=k===0?`<div class="ico">${SV.link}</div>`:k===1?`<div class="ico av">RJ</div>`:k===2?`<div class="ico" style="background:linear-gradient(145deg,#4cc3ff,#1d8fd6)">${SV.tg}</div>`:`<div class="ico" style="background:linear-gradient(145deg,#ffb26b,#e8456b)">${SV.open}</div>`;
+  let html=`${icon}<span class="tag">${k<3?t.step(k+1,3):'✓'}</span><h2>${esc(h)}</h2><p class="desc">${esc(p)}</p>`;
+  if(k===0)html+=`<div class="row"><input id="url" type="url" inputmode="url" autocomplete="off" placeholder="${t.ph}" value="${esc(st.url)}" aria-label="X post link"><button class="gloss" id="paste">${t.paste}</button></div><div class="msg" id="msg"></div>`;
+  else if(k<3)html+=`<a class="gloss" id="act" href="${k===1?X:TG}" target="_blank" rel="noopener">${k===1?SV.x:SV.tg} ${k===1?t.fx:t.jt}</a><div class="msg ${st.done[k]?'ok':''}" id="msg">${st.done[k]?t.good:''}</div>`;
+  else html+=`<div class="prev">${esc(st.url)}</div><a class="gloss hot" href="${esc(st.url)}" target="_blank" rel="noopener" style="width:100%">${SV.open} ${t.open}</a>`;
+  $('body').innerHTML=html;
+  $('back').disabled=k===0;
+  $('back').innerHTML=k===3?'↺ '+t.again:'← '+t.back;
+  $('next').style.visibility=k===3?'hidden':'visible';
+  bind();save();
+}
+function bind(){
+  const u=$('url');
+  if(u){u.addEventListener('input',()=>{st.url=u.value;msg('');save()});
+    u.addEventListener('keydown',e=>{if(e.key==='Enter')next()});
+    $('paste').addEventListener('click',async()=>{try{const v=await navigator.clipboard.readText();u.value=v;st.url=v;save();msg('')}catch(e){u.focus()}});}
+  const a=$('act');
+  if(a)a.addEventListener('click',()=>{st.clk[st.step]=Date.now();save();msg(T[st.lang].away)});
+}
+function next(){
+  const t=T[st.lang],k=st.step;
+  if(k===0){if(!valid(st.url)){msg(t.bad,'bad');return}st.done[0]=true}
+  else if(!st.done[k]){
+    const c=st.clk[k];if(!c){msg(t.first,'bad');return}
+    const el=Date.now()-c;
+    if(el<FAST){msg(t.fast,'bad');return}
+    if(el<WAIT){msg(t.more,'bad');return}
+    st.done[k]=true;
+  }
+  if(k<3){st.step++;render()}
+}
+$('next').addEventListener('click',next);
+$('back').addEventListener('click',()=>{if(st.step===3){st={lang:st.lang,step:0,url:'',done:[false,false,false],clk:[0,0,0]};render();return}if(st.step>0){st.step--;render()}});
+$('lang').addEventListener('change',e=>{st.lang=e.target.value;render()});
+render();
+}
+</script>
+</body>
+</html>
