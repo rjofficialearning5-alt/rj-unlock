@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>free comic sites · @Rjofficialearn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fafaf8;--soft:#f0efec;--ink:#111;--mute:#76767c;--line:#e4e3df;--acc:#e23d3d;--ok:#17a865}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button,input{font:inherit}
+.mono{font-family:"JetBrains Mono",monospace;letter-spacing:.08em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:580px;margin:auto;padding:20px 20px 40px}
+header{display:flex;justify-content:space-between;align-items:center;font-size:15px}
+header a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.av{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.tg{color:var(--mute)}
+.fav{display:flex;gap:8px;margin:44px 0 18px}
+.fav span{width:34px;height:34px;border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:#555}
+h1{font-size:clamp(42px,11.5vw,66px);line-height:1;letter-spacing:-.05em;font-weight:800;margin:0 0 16px}
+h1 span{color:var(--acc)}
+.lede{color:var(--mute);margin:0;max-width:42ch}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:0 24px 50px -30px rgba(0,0,0,.25);margin-top:30px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#55555c}
+.seg{display:flex;gap:6px;flex:1;max-width:160px}
+.seg i{flex:1;height:6px;border-radius:9px;background:#ececef}
+.seg i.on{background:var(--acc)}.seg i.dn{background:var(--ok)}
+.card h2{font-size:30px;letter-spacing:-.04em;line-height:1.1;margin:16px 0 6px;font-weight:800}
+.card p{margin:0 0 16px;color:var(--mute)}
+.card p a{color:var(--ink);font-weight:600}
+.inp{width:100%;font-size:16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--soft);color:var(--ink);min-height:52px}
+.inp:focus{outline:none;border-color:var(--ink);background:#fff}
+.btn{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;margin-top:10px;min-height:54px;border:0;border-radius:16px;background:var(--ink);color:#fff;font-weight:600;font-size:18px;cursor:pointer;text-decoration:none}
+.btn.y{background:var(--soft);color:var(--ink)}
+.btn.w{background:var(--soft);color:var(--ink)}
+.msg{min-height:22px;font-size:14px;margin-top:10px;color:#c4342d}
+.msg.ok{color:var(--ok)}
+.list{margin-top:44px}
+.list h3{font-size:clamp(34px,9vw,46px);letter-spacing:-.05em;line-height:1;font-weight:800;margin:0 0 16px}
+.site{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;margin-bottom:10px;text-decoration:none;position:relative}
+.site b{font-size:19px;display:block;padding-right:110px}
+.site span{font-size:15px;color:var(--mute)}
+.site i{position:absolute;right:14px;top:16px;font-style:normal;font-size:11px;font-weight:600;border-radius:99px;padding:3px 9px;background:#e7f7ee;color:#0d7a43;font-family:"JetBrains Mono",monospace;letter-spacing:.05em}
+.site i.part{background:#fdeaea;color:#a12b2b}
+.lock{filter:blur(6px);pointer-events:none;user-select:none}
+.note{font-size:13px;color:var(--mute);margin:8px 2px 0}
+footer{margin-top:34px;font-size:14px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://x.com/Rjofficialearn" target="_blank" rel="noopener"><span class="av">RJ</span>@Rjofficialearn</a>
+  <a class="tg" href="https://t.me/RjOfficialEarningBD" target="_blank" rel="noopener">Telegram ↗</a>
+</header>
+<div class="fav" aria-hidden="true"><span>W</span><span>T</span><span>G</span><span>H</span><span>D</span><span>C</span></div>
+<h1>stop paying<br>for <span>comics.</span></h1>
+<p class="lede">6 legal sites where you can read comics free. no piracy, no tricks. finish 3 quick steps to open the list.</p>
+
+<section class="card" aria-live="polite">
+  <div class="top"><span class="mono" id="lbl">STEP 1 OF 3</span><div class="seg" id="seg"><i></i><i></i><i></i></div></div>
+  <div id="body"></div>
+</section>
+
+<section class="list" id="list">
+  <h3>your free comic sites</h3>
+  <div id="sites"></div>
+  <p class="note">"free" = some or most comics free to read. Some sites also sell extra chapters. Always use the official site or app.</p>
+</section>
+
+<footer><span>made by <a href="https://x.com/Rjofficialearn" target="_blank" rel="noopener">@Rjofficialearn</a></span><span>RJ Official Earning</span></footer>
+</div>
+
+<script>
+{
+const X='https://x.com/Rjofficialearn',TG='https://t.me/RjOfficialEarningBD',WAIT=8000,FAST=4000;
+const SITES=[
+ {n:'WEBTOON',u:'https://www.webtoons.com/en/',d:'Thousands of comics free to read. Newest chapters sometimes cost coins.',t:'FREE'},
+ {n:'Tapas',u:'https://tapas.io',d:'Free indie comics. Some series unlock faster with paid ink.',t:'FREE'},
+ {n:'GlobalComix',u:'https://globalcomix.com',d:'Large free library. Paid plan only for extra titles.',t:'FREE'},
+ {n:'Hoopla',u:'https://www.hoopladigital.com',d:'Big-name comics free with a card from a library that supports it.',t:'LIBRARY CARD',p:1},
+ {n:'Digital Comic Museum',u:'https://digitalcomicmuseum.com',d:'Golden-age public domain comics, free to read and download.',t:'FREE'},
+ {n:'Comic Book Plus',u:'https://comicbookplus.com',d:'Thousands of old public domain comics, free and legal.',t:'FREE'}
+];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const valid=u=>/^https?:\/\/(www\.|mobile\.)?(x|twitter)\.com\/rjofficialearn\/status\/\d+/i.test(u.trim());
+let st={k:0,url:'',done:[0,0,0],clk:[0,0,0]};
+try{const s=JSON.parse(localStorage.getItem('rjcomics')||'null');if(s)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('rjcomics',JSON.stringify(st))}catch(e){}};
+const msg=(t,c)=>{const m=$('msg');if(m){m.textContent=t;m.className='msg '+(c||'')}};
+function sites(open){
+  $('sites').className=open?'':'lock';
+  $('sites').innerHTML=SITES.map(s=>`<a class="site" ${open?`href="${s.u}" target="_blank" rel="noopener"`:''}><i class="${s.p?'part':''}">${s.t}</i><b>${esc(s.n)} ↗</b><span>${esc(s.d)}</span></a>`).join('');
+}
+function render(){
+  const k=st.k;
+  [...$('seg').children].forEach((e,i)=>e.className=i<k?'dn':i===k?'on':'');
+  $('lbl').textContent=k<3?`STEP ${k+1} OF 3`:'UNLOCKED!';
+  let h='';
+  if(k===0)h=`<h2>drop a post link</h2><p>Copy the link of <a href="${X}" target="_blank" rel="noopener">any post from @Rjofficialearn</a> and paste it here.</p><input class="inp" id="url" type="url" inputmode="url" autocomplete="off" placeholder="x.com/Rjofficialearn/status/…" value="${esc(st.url)}" aria-label="post link"><button class="btn" id="next">continue →</button><div class="msg" id="msg"></div>`;
+  else if(k===1)h=`<h2>follow to unlock</h2><p>Follow @Rjofficialearn on X, then come back.</p><a class="btn y" id="act" href="${X}" target="_blank" rel="noopener">follow @Rjofficialearn ↗</a><button class="btn" id="next">i followed ✓</button><div class="msg ${st.done[1]?'ok':''}" id="msg">${st.done[1]?'nice! keep going.':''}</div>`;
+  else if(k===2)h=`<h2>join the telegram</h2><p>More free stuff drops in RJ Official Earning.</p><a class="btn y" id="act" href="${TG}" target="_blank" rel="noopener">join Telegram ↗</a><button class="btn" id="next">i joined ✓</button><div class="msg ${st.done[2]?'ok':''}" id="msg">${st.done[2]?'nice! one tap left.':''}</div>`;
+  else h=`<h2>unlocked.</h2><p>Thanks for the follow. Your list is open below.</p><button class="btn w" id="again">start over</button>`;
+  $('body').innerHTML=h;sites(k===3);bind();save();
+}
+function bind(){
+  const u=$('url');if(u){u.addEventListener('input',()=>{st.url=u.value;msg('');save()});u.addEventListener('keydown',e=>{if(e.key==='Enter')next()})}
+  const a=$('act');if(a)a.addEventListener('click',()=>{st.clk[st.k]=Date.now();save();msg('do it on the other page, then come back.','ok')});
+  const n=$('next');if(n)n.addEventListener('click',next);
+  const g=$('again');if(g)g.addEventListener('click',()=>{st={k:0,url:'',done:[0,0,0],clk:[0,0,0]};render()});
+}
+function next(){
+  const k=st.k;
+  if(k===0){if(!valid(st.url)){msg('paste a post link from @Rjofficialearn first.');return}st.done[0]=1}
+  else if(!st.done[k]){
+    const c=st.clk[k];
+    if(!c){msg('tap the button above first.');return}
+    const el=Date.now()-c;
+    if(el<FAST){msg('you came back too fast. do the step first!');return}
+    if(el<WAIT){msg('give it a few more seconds.');return}
+    st.done[k]=1;
+  }
+  st.k++;render();
+  if(st.k===3)$('list').scrollIntoView({behavior:'smooth'});
+}
+render();
+}
+</script>
+</body>
+</html>
